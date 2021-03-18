@@ -16,3 +16,5 @@ https://github.com/margaret-scheers/HelloWorld/commit/8bae90c9b49cd014a774e14c67
 add post request, demo with Mark Sage, added Lombok to define standard methods on User class. set up test file to run with its own copy of application.  Also used postman and saved.  To post you change to raw and json. Do not include id, we will let that get set.  https://github.com/margaret-scheers/HelloWorld/commit/a9ad4a3ddf1e187381cbfea8e7193f35d8a8c9bd
 
 Return a response, this makes the return code 201. https://github.com/margaret-scheers/HelloWorld/commit/a0d2a144d9527cc4af8fc9936ba3c61a6867a212
+
+handle a 404 on missing data on get.  https://github.com/margaret-scheers/HelloWorld/commit/fcda06ace370e2de078143b1edfb32da6aaea98e
