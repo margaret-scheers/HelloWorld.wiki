@@ -18,3 +18,5 @@ add post request, demo with Mark Sage, added Lombok to define standard methods o
 Return a response, this makes the return code 201. https://github.com/margaret-scheers/HelloWorld/commit/a0d2a144d9527cc4af8fc9936ba3c61a6867a212
 
 handle a 404 on missing data on get.  https://github.com/margaret-scheers/HelloWorld/commit/fcda06ace370e2de078143b1edfb32da6aaea98e
+
+add customized Exception Handling https://github.com/margaret-scheers/HelloWorld/commit/fcda06ace370e2de078143b1edfb32da6aaea98e
