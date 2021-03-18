@@ -21,3 +21,4 @@ handle a 404 on missing data on get.  https://github.com/margaret-scheers/HelloW
 
 add customized Exception Handling https://github.com/margaret-scheers/HelloWorld/commit/ec882d0e11769ee7f6b4d2a56cde806ad958e305
 
+add delete handler.  https://github.com/margaret-scheers/HelloWorld/commit/8d633a7ae155e0ca4c25d991de95cd44f991c8b9
