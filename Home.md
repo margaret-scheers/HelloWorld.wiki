@@ -12,3 +12,5 @@ set up a bean class (user) and add methods to UserDaoService
 
 add get methods.  
 https://github.com/margaret-scheers/HelloWorld/commit/8bae90c9b49cd014a774e14c6718763fec348bf4
+
+add post request, demo with Mark Sage, added Lombok to define standard methods on User class. set up test file.  https://github.com/margaret-scheers/HelloWorld/commit/a9ad4a3ddf1e187381cbfea8e7193f35d8a8c9bd
