@@ -24,3 +24,5 @@ add customized Exception Handling https://github.com/margaret-scheers/HelloWorld
 add delete handler.  https://github.com/margaret-scheers/HelloWorld/commit/8d633a7ae155e0ca4c25d991de95cd44f991c8b9
 
 add validation for user. https://github.com/margaret-scheers/HelloWorld/commit/e7cdf5b64c22e4ed24a225ec256ed523dfe07bf3
+
+pass url to all data back along with requested data for one user.  Using Hateoes.  https://github.com/margaret-scheers/HelloWorld/commit/8b2356e57715ff8647df67d48c46ec2837e33956
