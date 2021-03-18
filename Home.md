@@ -26,3 +26,5 @@ add delete handler.  https://github.com/margaret-scheers/HelloWorld/commit/8d633
 add validation for user. https://github.com/margaret-scheers/HelloWorld/commit/e7cdf5b64c22e4ed24a225ec256ed523dfe07bf3
 
 pass url to all data back along with requested data for one user.  Using Hateoes.  https://github.com/margaret-scheers/HelloWorld/commit/8b2356e57715ff8647df67d48c46ec2837e33956
+
+Internationalization.  https://github.com/margaret-scheers/HelloWorld/commit/ffa2f926817eaa0cb57676aa7809be9b1e14d622
