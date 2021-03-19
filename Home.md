@@ -38,3 +38,5 @@ Custom swagger annotations.  https://github.com/margaret-scheers/HelloWorld/comm
 Add a unit test for post.  https://github.com/margaret-scheers/HelloWorld/commit/2ef4402aed73e89feb0153fe1018102224456b0b
 
 Add an argument matcher.  https://github.com/margaret-scheers/HelloWorld/commit/ea9ae9bce6464751c6c21e6c54d76bb703e5fce8
+
+use a lambda expression for the argument matcher.  https://github.com/margaret-scheers/HelloWorld/commit/16d7dc745a701db9364b1cb8f4e1c5a119997750
