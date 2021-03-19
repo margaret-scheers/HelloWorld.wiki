@@ -50,3 +50,5 @@ Static filtering of fields (could not get list to compile). https://github.com/m
 versioning by URI.  https://github.com/margaret-scheers/HelloWorld/commit/a5dae82c0e25df1bcb8947eb6b0255bb745d7590
 
 define versioning 4 different ways.  https://github.com/margaret-scheers/HelloWorld/commits/master
+
+add jpa with h2 db, add new Gets. https://github.com/margaret-scheers/HelloWorld/commit/a4cc584bb1a40e5b194e8244e2e069e8868432a8
