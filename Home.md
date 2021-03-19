@@ -15,6 +15,8 @@ https://github.com/margaret-scheers/HelloWorld/commit/8bae90c9b49cd014a774e14c67
 
 add post request, demo with Mark Sage, added Lombok to define standard methods on User class. set up test file to run with its own copy of application.  Also used postman and saved.  To post you change to raw and json. Do not include id, we will let that get set.  https://github.com/margaret-scheers/HelloWorld/commit/a9ad4a3ddf1e187381cbfea8e7193f35d8a8c9bd
 
+
+
 add dynamic filtering.  https://github.com/margaret-scheers/HelloWorld/commit/7aff2b05e0b6488b5cf85f42164f40654e3afeda
 
 
@@ -46,3 +48,5 @@ use a lambda expression for the argument matcher.  https://github.com/margaret-s
 Static filtering of fields (could not get list to compile). https://github.com/margaret-scheers/HelloWorld/commit/4bf2dc0bc9e0414009e2659bba8a08c56825fba8
 
 versioning by URI.  https://github.com/margaret-scheers/HelloWorld/commit/a5dae82c0e25df1bcb8947eb6b0255bb745d7590
+
+define versioning 4 different ways.  https://github.com/margaret-scheers/HelloWorld/commits/master
