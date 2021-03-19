@@ -30,3 +30,5 @@ pass url to all data back along with requested data for one user.  Using Hateoes
 Internationalization.  https://github.com/margaret-scheers/HelloWorld/commit/ffa2f926817eaa0cb57676aa7809be9b1e14d622
 
 Document with swagger. Look at the documentation. http://localhost:8080/v2/api-docs   or http://localhost:8080/swagger-ui/  https://github.com/margaret-scheers/HelloWorld/commit/ce85dd2d44068368314d9b02ddcd20a1463fb989
+
+Custom swagger annotations.  https://github.com/margaret-scheers/HelloWorld/commit/e49877c41f04759b1f0a2d7965479eb7ba9385a8
