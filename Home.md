@@ -32,3 +32,5 @@ Internationalization.  https://github.com/margaret-scheers/HelloWorld/commit/ffa
 Document with swagger. Look at the documentation. http://localhost:8080/v2/api-docs   or http://localhost:8080/swagger-ui/  https://github.com/margaret-scheers/HelloWorld/commit/ce85dd2d44068368314d9b02ddcd20a1463fb989
 
 Custom swagger annotations.  https://github.com/margaret-scheers/HelloWorld/commit/e49877c41f04759b1f0a2d7965479eb7ba9385a8
+
+Add a unit test for post.  https://github.com/margaret-scheers/HelloWorld/commit/2ef4402aed73e89feb0153fe1018102224456b0b
